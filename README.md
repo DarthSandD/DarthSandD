@@ -23,6 +23,8 @@ Most of my work starts from one annoyance: engineers losing hours to repetitive 
 
 The studio site is a scroll-driven 3D story about the studio. Everything below shipped from this studio.
 
+Portfolio 2026: a 10-page catalog of the studio's six products.
+
 
 ---
 
@@ -68,12 +70,36 @@ Eight building-services calculators (HVAC, duct, electrical, plumbing, and more)
 
 ## More Darren Labs products
 
+### [DarrenCode](https://github.com/DarthSandD/DarrenCode)
+
+A full VS Code-compatible IDE on Android, from a personal fork of VSCodroid, merged with upstream main on 2 Dec 2026. The Claude Code extension installs on first run from Open VSX, and a Claude Code agent bridge connects it to my 9Router backend. In build, not released.
+
+
+`Kotlin` · `TypeScript` · `Claude Agent SDK`
+
+
+### [DarrenLM](https://github.com/DarthSandD/darrenlm)
+
+Claude CLI and Hermes CLI on Android, running natively as ARM64 Linux binaries inside the app, with VS Code via code-server. v1.2.18. Hermes is proven working; the acceptance gate is not passed yet.
+
+
+`Flutter` · `Dart` · `Termux` · `Python`
+
+
+### [Agent Room](https://github.com/DarthSandD/agent-room)
+
+A thin Android WebView shell for the Agent Room. The APK opens the configured room URL, and GitHub Actions builds the debug APK. Created 4 Dec 2026.
+
+
+`Kotlin` · `GitHub Actions`
+
+
 ### [FlutterKit](https://flutterhubsaas.vercel.app/)
 
 ![FlutterKit app templates](images/media-generation-media-generation-readme-flutte-0-75d428b8-038a-417e-aaa6-60fd4b4c117e.webp)
 
 
-A catalogue of Flutter templates, each built from a real app with its full source tree, plus originals. The storefront is live; paid checkout is coming soon.
+A catalogue of Flutter templates, each built from a real app with its full source tree, plus originals. 26 templates across 19 categories, 6 free. The store is closed while checkout is set up.
 
 
 `Flutter` · `Dart`
@@ -84,7 +110,7 @@ A catalogue of Flutter templates, each built from a real app with its full sourc
 ![Camellia retro camera](images/media-generation-media-generation-readme-camell-0-3b1136fd-1fa9-40e1-8d53-4f448b8f7960.webp)
 
 
-A retro camera app, rebuilt premium. Spring and rubber-band touch motion, in the same craft as the studio's other products.
+A retro camera app, rebuilt premium. Fifteen film looks in the Vintage 135 picker, with Tone, Color and Palette controls. v42 built, v41 deployed. The target is parity with GCam, the stock Samsung camera, and the Apple camera.
 
 
 `Flutter` · `Dart`
@@ -106,7 +132,7 @@ Spring and rubber-band touch motion for iOS-style interfaces.
 ![Saku budget app](images/media-generation-media-generation-readme-saku-j-0-f0d54fb8-ddbc-4e78-a035-25a119a67416.webp)
 
 
-A salary-first finance app for Android, in Bahasa Indonesia. Scan a QRIS code to check and record a payment before you make it, split your salary into buckets that must add up, and turn on Strict Mode when a bucket goes over its limit. Offline first, with optional Supabase sync. Handoff to your bank or wallet app is always a tap you confirm, never automatic.
+A salary-first finance app for Android, in Bahasa Indonesia. Scan a QRIS code to check and record a payment before you make it, split your salary into buckets that must add up, and turn on Strict Mode when a bucket goes over its limit. Offline first, with optional Supabase sync. Handoff to your bank or wallet app is always a tap you confirm, never automatic. v2.3.1, Android only.
 
 
 `Flutter` · `Dart` · `Supabase` · `Hive`
@@ -133,7 +159,7 @@ These are personal projects and study tools, not Darren Labs products.
 
 A small formatter for Universitas Terbuka students: paste a tuton discussion or assignment draft, get it back clean and ready to post. Built because I am one of those students.
 
-Live tool suspended on Render until 1 Dec, so no live link here for now.
+Live tool suspended on Render, so no live link here for now.
 
 
 `Python` · `Render`
@@ -159,6 +185,14 @@ Live forex, crypto, and stock signals with plain BUY/SELL calls instead of chart
 
 
 `HTML` · `JavaScript`
+
+
+### [ocr-automation](https://github.com/DarthSandD/ocr-automation)
+
+Offline Windows OCR automation: capture any window or region, import a PDF to CAD-grade raster, and arrange rows in a notepad. No cloud, no upload.
+
+
+`C#` · `WPF` · `Tesseract`
 
 
 ---
@@ -204,13 +238,16 @@ Inventor from first sketch to assemblies, sheet metal, and iLogic, in one search
 
 ## Stack I actually use
 
-`Python` · `JavaScript / TypeScript` · `Flutter / Dart` · `Kotlin` · `HTML / CSS`
-`FastAPI` · `Three.js` · `Cesium` · `Supabase` · `Cloudflare Workers` · `Cloudflare Pages` · `Render`
+`Python` · `JavaScript / TypeScript` · `Flutter / Dart` · `Kotlin` · `C# / WPF` · `HTML / CSS`
+`FastAPI` · `Three.js` · `Cesium` · `Supabase` · `Cloudflare Workers` · `Cloudflare Pages` · `Render` · `GitHub Actions`
 `AI agent orchestration` · `LLM APIs` · `HLS streaming`
 
 ## Currently
 
-- Saku QRIS Ledger is in private beta: Supabase tables live with Realtime on, Google sign-in still disabled, live phone sync still unproven.
+- Saku QRIS Ledger v2.3.1 is in private beta, Android only, no Play release yet.
+- DarrenCode is in build: VS Code on Android with Claude Code inside, merged with upstream VSCodroid main on 2 Dec 2026.
+- DarrenLM is at v1.2.18 with Hermes proven working; the acceptance gate is not passed yet.
+- Agent Room shipped 4 Dec 2026: an Android shell for the agent bridge room, CI-built APK.
 - Growing Darren Labs from a one-person studio with an agent fleet into a real company
 - Studying AI architecture in public, one pattern at a time
 
