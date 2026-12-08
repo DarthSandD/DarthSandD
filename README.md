@@ -1,4 +1,4 @@
-![Darren Labs banner](images/media-generation-media-generation-readme-banner-0-e3a181e7-55cc-49bb-818e-42e042c4c78e.webp)
+![Darren Labs banner](images/darren-labs-hero.webp)
 
 
 # Tri Adi Setiawan
@@ -6,10 +6,9 @@
 ### Darren Lieu
 
 
-I run **Darren Labs**, an agentic AI studio in Indonesia, and I'm on the path to becoming an AI architect.
+I run **Darren Labs**, a one-person agentic AI studio in Indonesia, working toward becoming an AI architect.
 
-
-Most of my work starts from one annoyance: engineers losing hours to repetitive power-system CAD and calculation work. So I build tools that capture, read, decide, and act, and I publish every app the studio finishes. I set the direction and the priorities. A fleet of AI agents does the execution, and nothing ships until it has been checked working.
+I build because I got tired of watching engineers lose hours to repetitive power-system CAD and calculation work. So I build agents that capture, read, decide, and act, with human-in-the-loop verification before anything ships. I set the direction, my agent fleet handles the execution, and nothing goes out unchecked.
 
 
 **Company site:** [Darren Labs](https://darrenlabs.pages.dev/) · **LinkedIn:** [Darren Labs](https://www.linkedin.com/company/darren-labs/) · **Daily builds:** [@darren.lin_ai](https://www.instagram.com/darren.lin_ai)
@@ -21,7 +20,7 @@ Most of my work starts from one annoyance: engineers losing hours to repetitive 
 
 ![Darren Labs studio](images/media-generation-media-generation-readme-darren-0-1b1f1a6c-5990-476e-9c17-3cc7f2dd1005.webp)
 
-The studio site is a scroll-driven 3D story about the studio. Everything below shipped from this studio.
+The studio site is a scroll-driven 3D story. Everything below shipped from it.
 
 Portfolio 2026: a 10-page catalog of the studio's six products.
 
@@ -38,7 +37,7 @@ Portfolio 2026: a 10-page catalog of the studio's six products.
 <img src="https://omnieyes.pages.dev/logo.svg" width="72" alt="Omni Eyes logo">
 
 
-A real-time earth-intelligence globe built on Cesium. Live aircraft, vessels, satellites, and fire data on one map, extended from the open-source God's Eye viewer with live public CCTV cameras from Indonesian cities, streamed as HLS inside the globe.
+A real-time earth-intelligence globe built on Cesium. Live aircraft, vessels, satellites, and fire data on one map. It builds on the open-source God's Eye viewer, with live public CCTV from Indonesian cities streamed in as HLS.
 
 
 `JavaScript` · `Cesium` · `Vite` · `HLS.js` · `Cloudflare Workers`
@@ -68,15 +67,35 @@ Eight building-services calculators (HVAC, duct, electrical, plumbing, and more)
 
 ---
 
-## More Darren Labs products
+## DarrenCode and the agent stack
 
 ### [DarrenCode](https://github.com/DarthSandD/DarrenCode)
 
-A full VS Code-compatible IDE on Android, from a personal fork of VSCodroid, merged with upstream main on 2 Dec 2026. The Claude Code extension installs on first run from Open VSX, and a Claude Code agent bridge connects it to my 9Router backend. In build, not released.
+VS Code on your phone, with AI agents inside. A full VS Code IDE on Android, with Claude Code, a hosted agent room, and model routing built in. In build, no release yet.
 
 
 `Kotlin` · `TypeScript` · `Claude Agent SDK`
 
+
+### [Styx Router](https://github.com/DarthSandD/styx-router)
+
+Routes your coding agents to 40+ providers through one local endpoint. RTK cuts 20-40% of tokens, and when a subscription runs out it falls back to cheap, then free. v0.1.0, a fork of 9Router.
+
+
+`TypeScript` · `Next.js` · `Node.js`
+
+
+### [StyxRoom](https://github.com/DarthSandD/styxroom)
+
+One room for you, your team, and your AI coding agents. Open source and self-hosted, with a lead agent that routes work and live progress on every task. v0.1.0, a fork of SuperHive, AGPL-3.0, and it stays public.
+
+
+`TypeScript` · `Electron` · `Node.js`
+
+
+---
+
+## More Darren Labs products
 
 ### [DarrenLM](https://github.com/DarthSandD/darrenlm)
 
@@ -99,7 +118,7 @@ A thin Android WebView shell for the Agent Room. The APK opens the configured ro
 ![FlutterKit app templates](images/media-generation-media-generation-readme-flutte-0-75d428b8-038a-417e-aaa6-60fd4b4c117e.webp)
 
 
-A catalogue of Flutter templates, each built from a real app with its full source tree, plus originals. 26 templates across 19 categories, 6 free. The store is closed while checkout is set up.
+A catalogue of Flutter templates, each built from a real app with its full source tree. 26 templates across 19 categories, 6 free. The store is closed while checkout is set up.
 
 
 `Flutter` · `Dart`
@@ -245,7 +264,8 @@ Inventor from first sketch to assemblies, sheet metal, and iLogic, in one search
 ## Currently
 
 - Saku QRIS Ledger v2.3.1 is in private beta, Android only, no Play release yet.
-- DarrenCode is in build: VS Code on Android with Claude Code inside, merged with upstream VSCodroid main on 2 Dec 2026.
+- DarrenCode is in build: VS Code on Android with Claude Code inside, now becoming a self-contained agent workspace with a hosted StyxRoom server. No release yet.
+- Styx Router and StyxRoom launched 7 Dec 2026 at v0.1.0: the router and the agent room behind DarrenCode.
 - DarrenLM is at v1.2.18 with Hermes proven working; the acceptance gate is not passed yet.
 - Agent Room shipped 4 Dec 2026: an Android shell for the agent bridge room, CI-built APK.
 - Growing Darren Labs from a one-person studio with an agent fleet into a real company
