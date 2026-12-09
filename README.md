@@ -18,7 +18,3 @@ Tri Adi Setiawan. Founder of Darren Labs, a one-person agentic AI studio in Indo
 ## Stack
 
 TypeScript, Python, Kotlin, Flutter / Dart, C#, JavaScript. Cloudflare, Supabase, Three.js, Cesium.
-
-## Now
-
-DarrenCode APK is on Drive, phone test pending. Styx Router and StyxRoom are live on npm. Open to remote AI roles, worldwide.
